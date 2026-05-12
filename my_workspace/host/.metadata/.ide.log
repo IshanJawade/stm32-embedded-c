@@ -1,0 +1,10 @@
+2026-05-06 00:00:53,757 [INFO] Activator:176 - 
+
+
+2026-05-06 00:00:53,763 [INFO] Activator:177 - !SESSION log4j initialized
+2026-05-06 00:00:57,716 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-05-06 00:00:58,158 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-05-06 00:00:58,201 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use intel architecture
+2026-05-06 00:00:58,202 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] sysctl exited with code 1
+2026-05-06 00:00:58,202 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Intel (x86_64)
+2026-05-06 00:13:26,975 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

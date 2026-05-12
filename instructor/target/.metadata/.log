@@ -1,0 +1,46 @@
+!SESSION 2026-04-11 15:29:15.478 -----------------------------------------------
+eclipse.buildId=Version 2.1.1
+java.version=21.0.9
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=x86_64, WS=cocoa, NL=en_US
+Framework arguments:  -keyring /Users/ishan/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch x86_64 -keyring /Users/ishan/.eclipse_keyring -data /Users/ishan/Desktop/code/Embedded/embedded-c/instructor/target
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-11 15:29:20.460
+!MESSAGE Log4j2 initialized with config file /Users/ishan/Desktop/code/Embedded/embedded-c/instructor/target/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-11 15:29:23.023
+!MESSAGE Started RMI Server, listening on port 41338
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:35.157
+!MESSAGE Indexed '001HelloWorld' (3 sources, 0 headers) in 0.865 sec: 71 declarations; 49 references; 11 unresolved inclusions; 0 syntax errors; 29 unresolved names (19%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:35.592
+!MESSAGE Indexed '008button_ISR' (3 sources, 0 headers) in 0.432 sec: 87 declarations; 65 references; 12 unresolved inclusions; 0 syntax errors; 46 unresolved names (23%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:39.683
+!MESSAGE Indexed '009packed_Vsnonpacked' (3 sources, 0 headers) in 0.025 sec: 77 declarations; 69 references; 11 unresolved inclusions; 0 syntax errors; 29 unresolved names (17%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:42.157
+!MESSAGE Indexed '003Add' (3 sources, 54 headers) in 2.47 sec: 2,095 declarations; 2,991 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.039%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:45.270
+!MESSAGE Indexed '004led_on' (3 sources, 53 headers) in 0.218 sec: 1,959 declarations; 2,852 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:45.503
+!MESSAGE Indexed '006pin_read' (3 sources, 53 headers) in 0.192 sec: 1,962 declarations; 2,862 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.041%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:45.673
+!MESSAGE Indexed '011keypad' (3 sources, 55 headers) in 0.168 sec: 2,110 declarations; 3,069 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.039%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:45.825
+!MESSAGE Indexed '002Sizeof' (3 sources, 55 headers) in 0.151 sec: 2,102 declarations; 2,999 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.039%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:45.969
+!MESSAGE Indexed '010led_toggle_bitfields' (3 sources, 54 headers) in 0.142 sec: 2,025 declarations; 2,924 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.04%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:46.104
+!MESSAGE Indexed '007volatile' (3 sources, 53 headers) in 0.133 sec: 1,958 declarations; 2,848 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-04-11 15:30:46.366
+!MESSAGE Indexed '005led_toggle' (3 sources, 53 headers) in 0.117 sec: 1,961 declarations; 2,859 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.041%)

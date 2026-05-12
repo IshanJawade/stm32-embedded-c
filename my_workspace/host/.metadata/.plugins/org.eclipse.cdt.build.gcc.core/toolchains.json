@@ -1,0 +1,1 @@
+[{"id":"gcc-x86_x64-/usr/local/bin/gcc-15","arch":"x86_x64","path":"/usr/local/bin/gcc-15","properties":[{"name":"os","value":"MacOS"},{"name":"arch","value":"x86_x64"}],"environment":[{"name":"PATH","operation":3,"value":"/usr/local/bin","delimiter":":"}]}]

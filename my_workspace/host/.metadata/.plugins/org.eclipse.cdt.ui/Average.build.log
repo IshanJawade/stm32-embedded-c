@@ -1,0 +1,6 @@
+19:13:22 **** Incremental Build of configuration Debug for project Average ****
+make all 
+make: Nothing to be done for `all'.
+
+19:13:22 Build Finished. 0 errors, 0 warnings. (took 132ms)
+

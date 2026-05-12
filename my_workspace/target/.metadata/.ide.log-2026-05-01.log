@@ -1,0 +1,21 @@
+2026-05-01 00:31:39,013 [INFO] Activator:176 - 
+
+
+2026-05-01 00:31:39,019 [INFO] Activator:177 - !SESSION log4j initialized
+2026-05-01 00:31:44,314 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-05-01 00:31:44,609 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-05-01 00:31:44,633 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use intel architecture
+2026-05-01 00:31:44,634 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] sysctl exited with code 1
+2026-05-01 00:31:44,634 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Intel (x86_64)
+2026-05-01 00:33:29,460 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-05-01 01:17:34,789 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=true
+2026-05-01 10:15:45,976 [INFO] Activator:176 - 
+
+
+2026-05-01 10:15:45,979 [INFO] Activator:177 - !SESSION log4j initialized
+2026-05-01 10:15:51,269 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-05-01 10:15:51,634 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Start the detection of the machine's architecture
+2026-05-01 10:15:51,679 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] use intel architecture
+2026-05-01 10:15:51,679 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] sysctl exited with code 1
+2026-05-01 10:15:51,680 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] Architecture: Intel (x86_64)
+2026-05-01 12:26:59,712 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
